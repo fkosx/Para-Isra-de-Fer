@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Para Isra de Fer💗</title>
+
+    <link rel="stylesheet" href="estilo.css">
+
+    <!-- Fuente bonita -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Pantalla de Bienvenida -->
+
+    <section id="inicio" class="pantalla activa">
+
+        <div class="contenedor">
+
+            <h1>Holiiii💗</h1>
+
+            <p>
+
+                Hice esta pequeña página especialmente para ti
+
+            </p>
+
+            <img src="ternu.jpg" class="img-bienvenida" alt="Detalle bonito">
+
+            <p>
+
+                Espero que te guste mucho, es la primera ves
+                que hago un detalle así
+
+            </p>
+
+            <button onclick="mostrarSeccion('menu')">
+
+                Entrar 
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- MENÚ PRINCIPAL -->
+
+    <section id="menu" class="pantalla">
+
+        <div class="contenedor">
+
+            <h1>Selecciona lo que tú quieras ver primero 💗</h1>
+
+            <p>
+
+                Puedes elegir cualquier opción.
+
+            </p>
+
+            <div class="menu">
+
+                <button onclick="mostrarSeccion('carta')">
+
+                    💌 Carta
+
+                </button>
+
+                <button onclick="mostrarSeccion('gusta')">
+
+                    🌸 Lo que me gusta de ti
+
+                </button>
+
+                <button onclick="mostrarSeccion('playlist')">
+
+                    🎵 Playlist
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- CARTA -->
+
+    <section id="carta" class="pantalla">
+
+        <div class="contenedor">
+
+            <h1>💌 Carta</h1>
+
+            <p>
+
+                corazón💗
+                Sé que no llevamos tantisimo de hablar y de conocernos jajs, pero es como si te conociera desde ya hace mucho tiempo, amo hablar contigo, me encanta poder seguir conociendote más y más, pq eso hace que me enamore mucho más de ti día con día, me encanta tu forma de ser, eres el más lindo, el más tierno, gracioso, simpatico, me encantas, no pensaba que existiera alguien tan maravilloso como tú y de verdad que anhelo tantisimo poder estar a tu lado mucho tiempo, nada me haría más feliz que poder tener algo tan bonito contigo, poder hacerte feliz todos los días, que tengamos mil citas, hacer contigo una historia tan bonita para contar.
+
+                Conocerte y estar contigo es la oportunidad más bonita q me esta dando la vida, te adoro como no tienes ideaaaa, me generas un sentimiento tan pero tan bonito, solo pensar en ti me hace sonreir me hace de lo más feliz acordarme de ti, me gustas demásiado, te quiero a ti y solo a ti para siempre, siempre, siempreeeeeeee, muak.😽💗
+
+                -Fer
+            </p>
+
+            <button onclick="mostrarSeccion('menu')">
+
+                ⬅ Volver al menú
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- COSAS QUE ME GUSTAN -->
+
+    <section id="gusta" class="pantalla">
+
+        <div class="contenedor">
+
+            <h1>🌸 Lo que me gusta de ti</h1>
+
+            <p>
+
+                🌸Tu voz
+                🌸Tu sonrisa
+                🌸Tu humor
+                🌸Tu risa
+                🌸Tu forma de ser
+                🌸Tu carita
+                🌸Como piensas
+                🌸Los escenariios tan random q te inventas para cuando vivamos juntos JAJAJA
+                🌸Tu sinceridad
+                🌸Me encanta como te emocionas cuando te digo algo lindo
+                🌸Lo empalagoso que eres
+
+            </p>
+
+            <button onclick="mostrarSeccion('menu')">
+
+                ⬅ Volver al menú
+
+            </button>
+
+        </div>
+
+    </section>
+
+<!-- PLAYLIST -->
+<section id="playlist" class="pantalla">
+
+        <div class="contenedor">
+
+            <h1>💗Nuestra canción💗</h1>
+            
+            <p>Es la canción más bonita y única q he escuchado y ahora que te conozco, le das sentido💗</p>
+            
+            <div class="contenedor-vinilo">
+                <img src="portada.jpg" id="vinilo" class="vinilo" alt="Portada">
+            </div>
+            
+            <audio id="miAudio" controls>
+                <source src="Versos de placer.mp3" type="audio/mpeg">
+            </audio>
+        
+            <br><br>
+        
+            <button onclick="mostrarSeccion('menu')">
+                ⬅ Volver al menú
+            </button>
+        
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

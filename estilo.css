@@ -1,0 +1,165 @@
+/* --- REGULACIÓN GENERAL --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    /* Un degradado elegante de rojo oscuro a un rojo quemado muy bonito */
+    background: linear-gradient(135deg, #8b0000 0%, #4a0000 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* --- CONTENEDOR PRINCIPAL --- */
+.contenedor {
+    background: #ffffff;
+    padding: 35px 25px;
+    border-radius: 25px;
+    /* Sombra profunda que hace resaltar la tarjeta sobre el fondo rojo */
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+    text-align: center;
+    max-width: 450px;
+    width: 100%;
+}
+
+/* --- TEXTOS --- */
+h1 {
+    color: #d32f2f; /* Rojo puro e intenso para los títulos */
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+p {
+    color: #2c3e50; /* Un tono oscuro casi negro para que tu carta se lea perfecto */
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    white-space: pre-line;
+}
+
+/* --- CONTROL DE PANTALLAS (Ocultar/Mostrar) --- */
+.pantalla {
+    display: none;
+}
+
+.pantalla.activa {
+    display: block;
+    animation: aparecer 0.5s ease-in-out forwards;
+}
+
+/* --- BOTONES GENERALES --- */
+button {
+    background-color: #d32f2f; /* Botón Rojo Intenso */
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(211, 47, 47, 0.4);
+    transition: all 0.3s ease;
+    width: auto;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #b71c1c; /* Rojo más oscuro al pasar el mouse */
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(211, 47, 47, 0.6);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+/* --- DISEÑO DEL MENÚ DE BOTONES --- */
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.menu button {
+    width: 100%;
+    background-color: #fff;
+    color: #d32f2f; /* Texto rojo */
+    border: 2px solid #d32f2f; /* Borde rojo */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.menu button:hover {
+    background-color: #d32f2f; /* Se rellena de rojo completo */
+    color: white;
+}
+
+/* --- REPRODUCTOR DE AUDIO --- */
+audio {
+    width: 100%;
+    margin-top: 15px;
+    border-radius: 30px;
+}
+
+/* --- DISEÑO DEL VINILO --- */
+.contenedor-vinilo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px auto;
+    width: 180px;
+    height: 180px;
+}
+
+.vinilo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 15px solid #111;
+    box-shadow: 0 0 0 4px #222, inset 0 0 15px rgba(0,0,0,0.8), 0 8px 20px rgba(0,0,0,0.3);
+    animation: rotarDisco 4s linear infinite;
+    animation-play-state: paused; 
+}
+
+.vinilo.gridando {
+    animation-play-state: running;
+}
+
+/* --- ANIMACIONES --- */
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes rotarDisco {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Estilos para la imagen de portada de la canción */
+.imagen-portada {
+    width: 200px; /* Ajusta este valor para hacerla más chica (por ejemplo, 150px o 250px) */
+    height: auto;   /* Esto mantiene la proporción de la imagen al cambiar el ancho */
+    border-radius: 15px; /* (Opcional) Le da bordes redondeados para que se vea más bonita */
+    display: block;    /* Para centrarla fácilmente */
+    margin: 20px auto; /* Centra la imagen horizontalmente y le da espacio arriba y abajo */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2); /* (Opcional) Le da una pequeña sombra */
+}
